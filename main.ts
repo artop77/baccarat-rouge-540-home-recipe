@@ -18,3 +18,4 @@ if (recipe.length < 1 || recipe.length > 1000) {
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", recipe, "utf8");
+// Contract: main.ts writes the 888-character recipe draft from BRIEF.md exactly, no trailing newline, to /output/entry.txt.
